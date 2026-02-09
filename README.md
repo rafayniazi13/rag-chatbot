@@ -176,7 +176,7 @@ rag_chatbot/
 
 ## Configuration
 
-Edit `.env` to customize:
+Edit `.env.example` to customize:
 
 ```bash
 # LLM Provider (openai or anthropic)
@@ -211,33 +211,6 @@ CHUNK_SIZE=1000
 CHUNK_OVERLAP=100
 TOP_K_RESULTS=5
 ```
-
-## Deployment
-
-### Deploy to Render
-
-1. Push to GitHub
-2. Create new Web Service on Render
-3. Connect repository
-4. Add environment variables
-5. Deploy!
-
-### Deploy to Railway
-
-```bash
-railway login
-railway init
-railway add
-railway up
-```
-
-## Contributing
-
-Contributions welcome! Please:
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
 
 ## License
 

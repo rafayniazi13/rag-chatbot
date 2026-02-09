@@ -1,0 +1,60 @@
+COMSATS UNIVERSITY ISLAMABAD
+Academic Policies and Procedures
+
+ATTENDANCE POLICY
+
+Students are required to maintain a minimum of 75% attendance in each course to be eligible for the final examination. Students failing to meet this requirement will be awarded an 'F' grade.
+
+In case of medical emergency or other valid reasons, students may apply for attendance relaxation through the Dean's office. Supporting documents must be provided within one week of absence.
+
+GRADING SYSTEM
+
+The university follows a semester credit hour system with the following grade distribution:
+- A+ (90-100): 4.00 GPA
+- A (85-89): 3.75 GPA
+- B+ (80-84): 3.50 GPA
+- B (75-79): 3.00 GPA
+- C+ (70-74): 2.50 GPA
+- C (65-69): 2.00 GPA
+- D (60-64): 1.00 GPA
+- F (below 60): 0.00 GPA
+
+INTERNSHIP REQUIREMENTS
+
+Students enrolled in the 5th semester of Computer Science programs are required to complete a mandatory internship. The internship must be:
+- Minimum duration: 6 weeks
+- Related to the field of study
+- Supervised by both a company mentor and faculty advisor
+- Documented with weekly progress reports
+
+Students must submit their internship completion certificate and final report by the end of the semester.
+
+LATE FEE SUBMISSION
+
+Fee submission deadlines are strictly enforced. Late fee submission will result in:
+- 1-7 days late: 1000 PKR fine
+- 8-14 days late: 2000 PKR fine
+- Beyond 14 days: Semester cancellation
+
+EXAMINATION RULES
+
+1. Students must bring their university ID card to all examinations
+2. Mobile phones and smart devices are strictly prohibited
+3. Students arriving more than 30 minutes late will not be allowed to enter
+4. Suspected cases of cheating will result in immediate disqualification
+
+ACADEMIC PROBATION
+
+Students whose semester GPA falls below 2.0 or cumulative GPA falls below 2.5 will be placed on academic probation. Students on probation must:
+- Reduce course load to maximum 12 credit hours
+- Meet with academic advisor bi-weekly
+- Achieve minimum 2.5 GPA in the probation semester
+
+DEGREE REQUIREMENTS
+
+To graduate with a Bachelor's degree in Computer Science, students must:
+- Complete 130 credit hours
+- Maintain minimum CGPA of 2.0
+- Complete Final Year Project
+- Clear all fee dues
+- Submit clearance forms from all departments

@@ -1,3 +1,32 @@
+# Project Status: Deprecated (Version 1)
+
+This repository contains the **initial version** of my Retrieval-Augmented Generation (RAG) chatbot.
+
+After completing this version, I redesigned the system to address several architectural and evaluation gaps, including:
+- explicit retrieval evaluation
+- documented failure modes (hallucination, bad retrieval)
+- domain specialization
+- clearer separation of concerns
+
+**The improved, production-oriented version is available here:**  
+https://github.com/rafayniazi13/rag-chatbot-final
+
+This repository is intentionally kept to demonstrate:
+- early design decisions
+- the learning and iteration process
+- how the system evolved over time
+
+## Limitations of This Version
+
+This version does NOT include:
+- formal retrieval evaluation (Precision@k, recall checks)
+- documented hallucination and failure analysis
+- confidence scoring or citation grounding
+- domain specialization
+
+These limitations are explicitly addressed in the newer version of the project.
+
+
 # RAG Document Q&A System
 
 A backend-focused **Retrieval-Augmented Generation (RAG)** system designed with production-style architecture, allowing users to upload documents and ask grounded, AI-powered questions.
